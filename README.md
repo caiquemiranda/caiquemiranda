@@ -1,9 +1,5 @@
-# Olá, eu sou o Caique Miranda 👋
-
-Desenvolvo sistemas web, APIs e ferramentas de dados para problemas reais de operação: registro de ponto em campo, monitoramento de alarmes de incêndio e assistentes de IA apoiados em documentação técnica.
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caiquemirand4-0A66C2?style=flat)](https://www.linkedin.com/in/caiquemirand4)
-[![X](https://img.shields.io/badge/X-@caiquemirand4__-000000?style=flat&logo=x&logoColor=white)](https://x.com/caiquemirand4_)
+[![X](https://img.shields.io/badge/X-@caiquemirand4__-000000?style=flat&logo=x&logoColor=white)](https://x.com/caiquemirand4)
 
 ## Projetos em destaque
 
