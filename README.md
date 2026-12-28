@@ -1,3 +1,5 @@
+Desenvolvedor full stack. Crio aplicações web, APIs e projetos de dados com Python, TypeScript e Java.
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caiquemirand4-0A66C2?style=flat)](https://www.linkedin.com/in/caiquemirand4)
 [![X](https://img.shields.io/badge/X-@caiquemirand4-000000?style=flat&logo=x&logoColor=white)](https://x.com/caiquemirand4)
 
@@ -5,12 +7,12 @@
 
 | Projeto | O que faz | Tecnologias |
 | --- | --- | --- |
-| **[Check-in IBSystems](https://github.com/caiquemiranda/check-in-ibsystems)** | Registro eletrônico de ponto para equipes técnicas em campo, com uso offline, marcações imutáveis e regras da Portaria 671/2021 | Java 21, Spring Boot, React, React Native, PostgreSQL |
-| **[SDAI Analytics](https://github.com/caiquemiranda/sdai-analytics)** | Análise do histórico de painéis de incêndio: linha do tempo até o minuto, detecção de episódios de falha e relatórios mensais | JavaScript, React, Node.js, SQLite |
-| **[Machine Learning em APIs](https://github.com/caiquemiranda/machine-learning-backend)** | 15 projetos que levam modelos de machine learning para APIs, de uma rota em Flask a um sistema multiusuário com login JWT | Python, FastAPI, scikit-learn, React, PostgreSQL |
 | **[Horizon](https://github.com/caiquemiranda/horizon-planner)** · [demo](https://caiquemiranda.github.io/horizon-planner/) | Planejador de projetos em linha do tempo, com zoom contínuo de anos até dias | TypeScript, React, Vite, Playwright |
+| **[Machine Learning em APIs](https://github.com/caiquemiranda/machine-learning-backend)** | 15 projetos que levam modelos de machine learning para APIs, de uma rota em Flask a um sistema multiusuário com login JWT | Python, FastAPI, scikit-learn, React, PostgreSQL |
 | **[Central Dashboard](https://github.com/caiquemiranda/central-dashboard)** | Página inicial pessoal com tarefas, atalhos, vídeos e cotações, para uso local ou na Cloudflare | JavaScript, Node.js, Cloudflare Workers, D1 |
 | **[Python Algo Trading](https://github.com/caiquemiranda/python-algo-trading)** | Estudos de trading algorítmico: coleta de dados, backtests e modelos de previsão | Python, MetaTrader 5, Prophet, Jupyter |
+| **[Compilador AV3](https://github.com/caiquemiranda/av3-java-compiler)** | Compilador de uma linguagem semelhante a C, da análise léxica à geração de código Java. Trabalho em grupo | Java 21, ANTLR 4, Maven, JUnit 5 |
+| **[Python Backend](https://github.com/caiquemiranda/python-backend)** | Trilha de 20 projetos, do servidor HTTP sem framework a aplicações completas com interface em React | Python, Flask, FastAPI, Django, React |
 
 <a href="https://caiquemiranda.github.io/horizon-planner/">
   <img src="https://raw.githubusercontent.com/caiquemiranda/horizon-planner/develop/docs/assets/timeline-macro-dark.png" alt="Linha do tempo do Horizon com projetos distribuídos entre 2026 e 2029" width="100%">
