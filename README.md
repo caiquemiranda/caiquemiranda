@@ -7,7 +7,7 @@
 | --- | --- | --- |
 | **[Check-in IBSystems](https://github.com/caiquemiranda/check-in-ibsystems)** | Registro eletrônico de ponto para equipes técnicas em campo, com uso offline, marcações imutáveis e regras da Portaria 671/2021 | Java 21, Spring Boot, React, React Native, PostgreSQL |
 | **[SDAI Analytics](https://github.com/caiquemiranda/sdai-analytics)** | Análise do histórico de painéis de incêndio: linha do tempo até o minuto, detecção de episódios de falha e relatórios mensais | JavaScript, React, Node.js, SQLite |
-| **[RAG-Simplex](https://github.com/caiquemiranda/RAG-Simplex)** | Assistente técnico que responde a falhas de painéis Simplex com citações da documentação, sem depender de API paga | Python, FastAPI, ChromaDB, React |
+| **[Machine Learning em APIs](https://github.com/caiquemiranda/machine-learning-backend)** | 15 projetos que levam modelos de machine learning para APIs, de uma rota em Flask a um sistema multiusuário com login JWT | Python, FastAPI, scikit-learn, React, PostgreSQL |
 | **[Horizon](https://github.com/caiquemiranda/horizon-planner)** · [demo](https://caiquemiranda.github.io/horizon-planner/) | Planejador de projetos em linha do tempo, com zoom contínuo de anos até dias | TypeScript, React, Vite, Playwright |
 | **[Central Dashboard](https://github.com/caiquemiranda/central-dashboard)** | Página inicial pessoal com tarefas, atalhos, vídeos e cotações, para uso local ou na Cloudflare | JavaScript, Node.js, Cloudflare Workers, D1 |
 | **[Python Algo Trading](https://github.com/caiquemiranda/python-algo-trading)** | Estudos de trading algorítmico: coleta de dados, backtests e modelos de previsão | Python, MetaTrader 5, Prophet, Jupyter |
