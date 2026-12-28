@@ -1,78 +1,54 @@
-[![Linkedin Badge](https://img.shields.io/badge/linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white&link=https://www.linkedin.com/in/caiquemirand4)](https://www.linkedin.com/in/caiquemirand4)
-<br></br>
+# Olá, eu sou o Caique Miranda 👋
 
- ## 🚀 **Linguagens e Ferramentas:**
+Desenvolvo sistemas web, APIs e ferramentas de dados para problemas reais de operação: registro de ponto em campo, monitoramento de alarmes de incêndio e assistentes de IA apoiados em documentação técnica.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-caiquemirand4-0A66C2?style=flat)](https://www.linkedin.com/in/caiquemirand4)
+[![X](https://img.shields.io/badge/X-@caiquemirand4__-000000?style=flat&logo=x&logoColor=white)](https://x.com/caiquemirand4_)
 
- 📋 Languages:
+## Projetos em destaque
 
- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
- ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg??style=for-the-badge&logo=openjdk&logoColor=black)
- ![Go](https://img.shields.io/badge/go-3776AB?style=flat&logo=GO&logoColor=white)
- ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
- ![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
- ![R](https://img.shields.io/badge/R-%23276DC3.svg?style=flat&logo=r&logoColor=white)
- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
----
- 🌐 Web:
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| **[Check-in IBSystems](https://github.com/caiquemiranda/check-in-ibsystems)** | Registro eletrônico de ponto para equipes técnicas em campo, com uso offline, marcações imutáveis e regras da Portaria 671/2021 | Java 21, Spring Boot, React, React Native, PostgreSQL |
+| **[SDAI Analytics](https://github.com/caiquemiranda/sdai-analytics)** | Análise do histórico de painéis de incêndio: linha do tempo até o minuto, detecção de episódios de falha e relatórios mensais | JavaScript, React, Node.js, SQLite |
+| **[RAG-Simplex](https://github.com/caiquemiranda/RAG-Simplex)** | Assistente técnico que responde a falhas de painéis Simplex com citações da documentação, sem depender de API paga | Python, FastAPI, ChromaDB, React |
+| **[Horizon](https://github.com/caiquemiranda/horizon-planner)** · [demo](https://caiquemiranda.github.io/horizon-planner/) | Planejador de projetos em linha do tempo, com zoom contínuo de anos até dias | TypeScript, React, Vite, Playwright |
+| **[Central Dashboard](https://github.com/caiquemiranda/central-dashboard)** | Página inicial pessoal com tarefas, atalhos, vídeos e cotações, para uso local ou na Cloudflare | JavaScript, Node.js, Cloudflare Workers, D1 |
+| **[Python Algo Trading](https://github.com/caiquemiranda/python-algo-trading)** | Estudos de trading algorítmico: coleta de dados, backtests e modelos de previsão | Python, MetaTrader 5, Prophet, Jupyter |
 
- ![Django](https://img.shields.io/badge/Django-092E20?style=fflat&logo=django&logoColor=white)
- ![FastApi](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
- ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
- ![Next.js](https://img.shields.io/badge/Next.js-black?logo=next.js&logoColor=white)
- ![React](https://img.shields.io/badge/React-%2320232a.svg?logo=react&logoColor=%2361DAFB)
- ![Angular](https://img.shields.io/badge/Angular-%23DD0031.svg?logo=angular&logoColor=white)
- ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=fff)
- ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?logo=html5&logoColor=white)
- ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=fff)
----
- 💾 Databases:
+<a href="https://caiquemiranda.github.io/horizon-planner/">
+  <img src="https://raw.githubusercontent.com/caiquemiranda/horizon-planner/develop/docs/assets/timeline-macro-dark.png" alt="Linha do tempo do Horizon com projetos distribuídos entre 2026 e 2029" width="100%">
+</a>
 
- ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
- ![Postgres](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
- ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
- ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
----
- 
- 🕓 Version Control:
+## Tecnologias
 
- ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
- ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white)
----
- 💻 IDEs/Editors:
+**Linguagens**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 
- ![Visual Studio Code](https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=vsc&logoColor=white)
- ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=flat&logo=jupyter&logoColor=white)
- ![Pycharm](https://img.shields.io/badge/-Pycharm-black?logo=pycharm&logoColor=green&style=flat)
- ![Spyder](https://img.shields.io/badge/Spyder-838485?style=flat&logo=spyder%20ide&logoColor=maroon)
- ![Sublime Text](https://img.shields.io/badge/Sublime%20Text-%23575757.svg?logo=sublime-text&logoColor=important)
- ![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?logo=Eclipse&logoColor=white)
- ![NetBeans IDE](https://img.shields.io/badge/NetBeans%20IDE-1B6AC6.svg?logo=apache-netbeans-ide&logoColor=white)
- ---
- 📈 Data Analysis:
+**Web e APIs**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
 
- ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
- ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
- ![Matplotlib](https://img.shields.io/badge/Matplotlib-%233F4F75.svg?style=flat&logo)
- ![Seaborn](https://img.shields.io/badge/Seaborn-%233F4F75.svg?style=flat&logo)
- ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white)
- ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white)
----
+**Dados e machine learning**<br>
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 
- 🤖 Machine Leanring / Deep Learning:
+**Bancos e infraestrutura**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
- ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
- ![Tensor Flow](https://img.shields.io/badge/-TensorFlow-black?logo=tensorflow&logoColor=orange&style=flat)
- ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white)
----
- ☁ Cloud:
-
- ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
- ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white)
- ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white)
- ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=flat&logo=heroku&logoColor=white)
----
-
-<a href="https://github.com/caiquemiranda/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=caiquemiranda"></a>
-
-<br/>
+<img src="https://komarev.com/ghpvc/?username=caiquemiranda&label=Visitas&style=flat" alt="Visitas ao perfil">
