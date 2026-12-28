@@ -1,5 +1,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-caiquemirand4-0A66C2?style=flat)](https://www.linkedin.com/in/caiquemirand4)
-[![X](https://img.shields.io/badge/X-@caiquemirand4 -000000?style=flat&logo=x&logoColor=white)](https://x.com/caiquemirand4)
+[![X](https://img.shields.io/badge/X-@caiquemirand4-000000?style=flat&logo=x&logoColor=white)](https://x.com/caiquemirand4)
 
 ## Projetos em destaque
 
