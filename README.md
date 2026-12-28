@@ -17,7 +17,7 @@ Desenvolvo sistemas web, APIs e ferramentas de dados para problemas reais de ope
 | **[Python Algo Trading](https://github.com/caiquemiranda/python-algo-trading)** | Estudos de trading algorítmico: coleta de dados, backtests e modelos de previsão | Python, MetaTrader 5, Prophet, Jupyter |
 
 <a href="https://caiquemiranda.github.io/horizon-planner/">
-  <img src="https://raw.githubusercontent.com/caiquemiranda/horizon-planner/develop/docs/assets/dashboard-dark.png" alt="Linha do tempo do Horizon com projetos distribuídos por mês" width="100%">
+  <img src="https://raw.githubusercontent.com/caiquemiranda/horizon-planner/develop/docs/assets/timeline-macro-dark.png" alt="Linha do tempo do Horizon com projetos distribuídos entre 2026 e 2029" width="100%">
 </a>
 
 ## Tecnologias
